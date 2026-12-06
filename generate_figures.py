@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 from scipy.optimize import brentq
 from scipy.integrate import solve_ivp
 
-OUT_DIR = "/working_dir/c_b86faad87bba67bf/artifacts/file_generation/ttl=63d/output"
+OUT_DIR = "."
 os.makedirs(OUT_DIR, exist_ok=True)
 
 plt.rcParams.update({

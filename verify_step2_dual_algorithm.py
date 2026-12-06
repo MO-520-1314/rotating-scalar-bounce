@@ -261,11 +261,11 @@ for n in n_export:
     k_mpc = n * (0.05 / n_piv)
     rows.append((k_mpc, pr, pt))
 
-out_path = "/working_dir/c_b86faad87bba67bf/artifacts/file_generation/ttl=63d/output/Pk_C1.dat"
+out_path = "Pk_C1.txt"
 with open(out_path, "w") as f:
     f.write("# Benchmark C1 (g_min=-0.04, p=2 inverse-power plateau, continuous Gamma=0.002)\n")
     f.write(f"# Omega_K,0 = {OmK_C:.6e}, n_piv = {n_piv:.2f}, a0*M_Pl = {a0_MPl:.6e}\n")
     f.write("# k [Mpc^-1]          P_R(k)               P_t(k)\n")
     for k_v, pr_v, pt_v in rows:
         f.write(f"{k_v:20.10e} {pr_v:20.10e} {pt_v:20.10e}\n")
-print(f"\nExported CAMB/CLASS primordial spectrum table ({len(rows)} modes) to Pk_C1.dat!")
+print(f"\nExported CAMB/CLASS primordial spectrum table ({len(rows)} modes) to Pk_C1.txt!")
